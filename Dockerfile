@@ -13,4 +13,4 @@ WORKDIR /app
 RUN make update
 
 ENV SHELL=/bin/bash
-ENTRYPOINT ["./docker/app_entrypoint.sh"]
+ENTRYPOINT ["./docker/dev_entrypoint.sh"]
