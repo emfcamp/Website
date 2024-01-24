@@ -1,6 +1,6 @@
 {% from '_receipthelpers.html' import render_header, render_barcode with context %}
 
-  {% for ticket in vehicle_tickets %}
+  {% for ticket in parking_tickets %}
     {{ render_header(ticket.owner) }}
     <h3>Parking ticket {{ loop.index }}</h3>
     <div class="vehicle-tickets">
