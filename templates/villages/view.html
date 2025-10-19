@@ -1,6 +1,6 @@
-{% from "_formhelpers.html" import render_field %}
 {% extends "base.html" %}
 {% block title %}Village: {{village.name}}{% endblock %}
+{% block foot %}<script src="{{static_url_for('static', filename="js/sandboxed-iframe.js")}}"></script>{% endblock%}
 {% block body %}
 {% if village.url %}
 <h2><a href="{{ village.url }}" rel="nofollow" target="_blank">{{village.name}}</a></h2>
@@ -10,6 +10,10 @@
 
 {% if village.description %}
 <p>{{village.description}}</p>
+{% endif %}
+
+{% if village_long_description_html %}
+<p>{{village_long_description_html}}</p>
 {% endif %}
 
 {# TODO: embed a map somehow? #}
